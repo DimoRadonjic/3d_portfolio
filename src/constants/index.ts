@@ -366,4 +366,22 @@ const projects = [
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+// Small apps built in spare time; images are each app's share card in public/side-apps.
+const sideApps = [
+  { name: "Maquetry", slug: "maquetry", pitch: "Draw a floor plan at real size and get every wall, floor and roof as parts for a laser cutter or a knife, with a 3D preview.", url: "https://maquetry.pages.dev" },
+  { name: "Foldkeep", slug: "foldkeep", pitch: "Draw a dungeon on a 3D cutting mat and print numbered floors, walls and doors to fold up for tabletop games.", url: "https://foldkeep.pages.dev" },
+  { name: "Rifflebook", slug: "rifflebook", pitch: "Turns a phone video into a flipbook to print and cut at home, with a second hidden film in the same book.", url: "https://rifflebook.pages.dev" },
+  { name: "Deskquest", slug: "deskquest", pitch: "One-minute stretch games played in front of the webcam. Body tracking runs on the device, nothing is uploaded.", url: "https://deskquest.pages.dev" },
+  { name: "Tuneglide", slug: "tuneglide", pitch: "A singing game: the pitch of your voice steers a paper glider through caves shaped like melodies.", url: "https://tuneglide.pages.dev" },
+  { name: "Kanafall", slug: "kanafall", pitch: "Learn to write Japanese kana. Letters fall like rain and pop when you draw them by hand, stroke order included.", url: "https://kanafall.pages.dev" },
+  { name: "Packmark", slug: "packmark", pitch: "Moving box labels with a QR code that lists what is inside. Any phone camera can read it, no app needed.", url: "https://packmark.pages.dev" },
+  { name: "Tablesmith", slug: "tablesmith", pitch: "Seating planner for weddings and parties: paste the guest list, seat people with a tap, print the table plan.", url: "https://tablesmith-app.pages.dev" },
+  { name: "Staynote", slug: "staynote", pitch: "House guide for holiday rental hosts: one guest link, a Wi-Fi QR code and a printable welcome card.", url: "https://staynote-app.pages.dev" },
+  { name: "Rotafair", slug: "rotafair", pitch: "Weekly staff schedule for cafés and shops that spreads hours fairly and keeps days off and rest time.", url: "https://rotafair.pages.dev" },
+  { name: "Tripstub", slug: "tripstub", pitch: "Trip expense splitter: who paid what, and the fewest payments to make everyone even.", url: "https://tripstub.pages.dev" },
+  { name: "Dotwall", slug: "dotwall", pitch: "Habit tracker with daily check-ins, streaks and a printable poster with one dot for every day of the year.", url: "https://dotwall.pages.dev" },
+  { name: "Proformly", slug: "proformly", pitch: "Pro-forma invoices and quotes for freelancers, in any currency, saved as a clean PDF.", url: "https://proformly.pages.dev" },
+  { name: "Little Wins", slug: "littlewins", pitch: "Printable chore and reward charts for kids: pick the chores, set a reward, print it for the fridge.", url: "https://littlewins-chart.pages.dev" },
+];
+
+export { services, technologies, experiences, testimonials, projects, sideApps };
