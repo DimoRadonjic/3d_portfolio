@@ -16,11 +16,11 @@ const Hero = () => {
 
         <div>
           <h1 className={`${styles.heroHeadText} text-white`}>
-            Hi, I'm <span className='text-[#915EFF]'>Dimitrije Radonjic</span>
+            Hi, I'm <span className='text-[#915EFF]'>Dimitrije Radonjić</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            React Developer / <br className='sm:block hidden' />
-            Frontend Developer
+            Frontend Engineer working in <br className='sm:block hidden' />
+            React, Vue 3 and Angular
           </p>
         </div>
       </div>
@@ -28,7 +28,7 @@ const Hero = () => {
       <ComputersCanvas />
 
       <div className='absolute xs:bottom-10 bottom-32 w-full flex justify-center items-center'>
-        <a href='#about'>
+        <a href='#about' aria-label='Scroll to overview'>
           <div className='w-[35px] h-[64px] rounded-3xl border-4 border-secondary flex justify-center items-start p-2'>
             <motion.div
               animate={{
