@@ -6,6 +6,7 @@ import {
   Navbar,
   Tech,
   Works,
+  SideApps,
   StarsCanvas,
 } from './components';
 
@@ -21,6 +22,7 @@ const App = () => {
         <Experience />
         <Tech />
         <Works />
+        <SideApps />
         {/* <Feedbacks /> */}
         <div className='relative z-0'>
           <Contact />
