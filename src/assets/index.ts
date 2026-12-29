@@ -31,6 +31,8 @@ import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
 import kotorCableCar from "./kotor-cable-car.png";
 import customShirtSite from "./custom-shirt-site.png";
+import nolariSite from "./nolari.webp";
+import ayoriSite from "./ayori.webp";
 import imageGallery from "./image-gallery-site.png";
 import sass from "./sass.png";
 import profitappLogo from "./profitapp-logo.ico";
@@ -44,6 +46,8 @@ export {
   acmeLogo,
   memoryGame,
   customShirtSite,
+  nolariSite,
+  ayoriSite,
   imageGallery,
   logo,
   sass,

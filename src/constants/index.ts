@@ -16,6 +16,8 @@ import {
   threejs,
   sass,
   customShirtSite,
+  nolariSite,
+  ayoriSite,
   imageGallery,
   kotorCableCar,
   acmeLogo,
@@ -306,6 +308,32 @@ const projects = [
     ],
     image: kotorCableCar,
     site_link: "https://kotorcablecar.me",
+    source_code_link: "",
+  },
+  {
+    name: "NOLARI",
+    description:
+      "Website for a Dubai brand of Japanese thobe fabrics: a fabric catalogue with a page per fabric, and an enquiry list that works as a wholesale cart and opens WhatsApp with the selection already written out.",
+    tags: [
+      { name: "nextjs", color: "blue-text-gradient" },
+      { name: "typescript", color: "green-text-gradient" },
+      { name: "tailwind", color: "pink-text-gradient" },
+    ],
+    image: nolariSite,
+    site_link: "https://nolarifabrics.com",
+    source_code_link: "",
+  },
+  {
+    name: "Ayori",
+    description:
+      "Online shop for Japanese thobe fabrics in English and Arabic, where the whole layout flips right-to-left in Arabic. Search, filters, bag, wishlist and checkout, built without a framework.",
+    tags: [
+      { name: "javascript", color: "blue-text-gradient" },
+      { name: "i18n", color: "green-text-gradient" },
+      { name: "rtl", color: "pink-text-gradient" },
+    ],
+    image: ayoriSite,
+    site_link: "https://ayorifabrics.com",
     source_code_link: "",
   },
   {
